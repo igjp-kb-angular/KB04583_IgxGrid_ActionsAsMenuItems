@@ -1,0 +1,10 @@
+<igx-grid #grid primaryKey="ID" [data]="data" width="400px">
+  <igx-column field="ID" width="100px"></igx-column>
+  <igx-column field="ContactName" width="150px" [editable]="true"></igx-column>
+  <igx-column field="IsActive" width="150px" header="Is active?" dataType="boolean" [editable]="true"></igx-column>
+  <igx-action-strip>
+    <!-- asMenuItems を有効にすると、行のアクションがメニュー項目として表示される -->
+    <igx-grid-pinning-actions [asMenuItems]="true"></igx-grid-pinning-actions>
+    <igx-grid-editing-actions [asMenuItems]="true"></igx-grid-editing-actions>
+  </igx-action-strip>
+</igx-grid>

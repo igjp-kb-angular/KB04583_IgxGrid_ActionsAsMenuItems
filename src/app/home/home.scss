@@ -1,0 +1,8 @@
+@use '@infragistics/igniteui-angular/theming' as *;
+
+:host {
+  display: block;
+  margin: 2rem;
+  // 旧版の displayDensity="compact" に相当する、小さいサイズ
+  --ig-size: var(--ig-size-small);
+}

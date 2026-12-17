@@ -1,27 +1,27 @@
-# IgxGridColumnPinningColumnHiding
+# [Ignite UI for Angular 10.2 新機能] IgxGrid asMenuItems インプットによる行のピン止めと編集機能の呼び出し
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 10.0.8.
+IgxGrid の行にマウスカーソルを重ねると表示されるアクションを、メニュー項目として表示するサンプルです。
 
-## Development server
+`igx-grid-pinning-actions` (行のピン止め) と `igx-grid-editing-actions` (行の編集と削除) には、`asMenuItems` インプットがあります。
+これを `true` にすると、行の右端のメニューから、行のピン止めと編集機能を呼び出せます。
+旧版の `displayDensity="compact"` は、最新版では CSS カスタムプロパティ `--ig-size` で指定します。
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
+詳しい解説は、KB 記事「[[Ignite UI for Angular 10.2 新機能] IgxGrid asMenuItems インプットによる行のピン止めと編集機能の呼び出し](https://kb.jp.infragistics.com/?p=4583)」を参照してください。
 
-## Code scaffolding
+## ポイント
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+- [src/app/home/home.html](src/app/home/home.html): `igx-action-strip` の中に、`asMenuItems` を有効にしたピン止めと編集のアクションを配置しています。
+- [src/app/home/home.scss](src/app/home/home.scss): グリッドのサイズを、`--ig-size` で小さくしています。
 
-## Build
+## 実行方法
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory. Use the `--prod` flag for a production build.
+Node.js と npm が必要です。以下のコマンドで実行できます。
 
-## Running unit tests
+```powershell
+npm ci
+npm run dev
+```
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+## ライセンス
 
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via [Protractor](http://www.protractortest.org/).
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI README](https://github.com/angular/angular-cli/blob/master/README.md).
+このリポジトリは Unlicense で公開されています。詳細は [LICENSE](LICENSE) を参照してください。
